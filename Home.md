@@ -1,1 +1,1 @@
-Custom_OpenClash_Rules wiki!
+Welcome to the Custom_OpenClash_Rules wiki!
